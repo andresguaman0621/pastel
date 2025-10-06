@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Ti, Mi Amor</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Quicksand:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background: linear-gradient(135deg, #ffeef8 0%, #e8f4ff 50%, #fff5e8 100%);
+            min-height: 100vh;
+        }
+        
+        .handwriting {
+            font-family: 'Caveat', cursive;
+        }
+        
+        .card {
+            background: linear-gradient(145deg, #fff9fc, #ffffff);
+            box-shadow: 0 20px 60px rgba(255, 182, 193, 0.3);
+            animation: fadeInUp 1s ease-out;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .heart {
+            animation: heartbeat 2s ease-in-out infinite;
+        }
+        
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            10%, 30% { transform: scale(1.1); }
+            20%, 40% { transform: scale(1); }
+        }
+        
+        .float {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .sparkle {
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            background: radial-gradient(circle, #ffd700, transparent);
+            border-radius: 50%;
+            animation: sparkle 2s ease-in-out infinite;
+            opacity: 0;
+        }
+        
+        @keyframes sparkle {
+            0%, 100% { opacity: 0; transform: scale(0); }
+            50% { opacity: 1; transform: scale(1); }
+        }
+        
+        .btn-interactive {
+            transition: all 0.3s ease;
+        }
+        
+        .btn-interactive:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(255, 182, 193, 0.4);
+        }
+        
+        .message-section {
+            opacity: 0;
+            animation: fadeIn 1s ease-out forwards;
+        }
+        
+        @keyframes fadeIn {
+            to { opacity: 1; }
+        }
+        
+        .section-1 { animation-delay: 0.3s; }
+        .section-2 { animation-delay: 0.6s; }
+        .section-3 { animation-delay: 0.9s; }
+        .section-4 { animation-delay: 1.2s; }
+    </style>
+</head>
+<body class="flex items-center justify-center p-4">
+    <div class="card relative max-w-2xl w-full rounded-3xl p-8 md:p-12">
+        <!-- Sparkles decorativos -->
+        <div class="sparkle" style="top: 10%; left: 15%; animation-delay: 0s;"></div>
+        <div class="sparkle" style="top: 20%; right: 20%; animation-delay: 0.5s;"></div>
+        <div class="sparkle" style="bottom: 30%; left: 10%; animation-delay: 1s;"></div>
+        <div class="sparkle" style="bottom: 15%; right: 15%; animation-delay: 1.5s;"></div>
+        
+        <!-- Header con emoji de postre flotante -->
+        <div class="text-center mb-8">
+            <div class="text-6xl mb-4 float">🍰</div>
+            <h1 class="handwriting text-5xl text-pink-400 mb-2">Para Ti, Mi Amor</h1>
+            <div class="flex justify-center gap-2 text-2xl">
+                <span class="heart">💕</span>
+                <span class="heart" style="animation-delay: 0.3s;">✨</span>
+                <span class="heart" style="animation-delay: 0.6s;">💕</span>
+            </div>
+        </div>
+        
+        <!-- Mensaje principal -->
+        <div class="space-y-6 text-gray-700">
+            <div class="message-section section-1 bg-gradient-to-r from-pink-50 to-purple-50 rounded-2xl p-6 border-l-4 border-pink-300">
+                <p class="text-lg leading-relaxed">
+                    <span class="text-2xl">🎂</span> Con este postre, quiero reconocer <strong class="text-pink-500">el esfuerzo y empeño</strong> que has puesto en este proyecto. Aún estamos a tiempo y estamos esperando con fe.
+                </p>
+            </div>
+            
+            <div class="message-section section-2 bg-gradient-to-r from-blue-50 to-cyan-50 rounded-2xl p-6 border-l-4 border-blue-300">
+                <p class="text-lg leading-relaxed">
+                    <span class="text-2xl">💭</span> Pero si no llega a darse, quiero que recuerdes <strong class="text-blue-500">los momentos hermosos</strong>: desde que me comentaste la idea por primera vez, todas las reuniones, el apoyo de las personas que te amamos...
+                </p>
+            </div>
+            
+            <div class="message-section section-3 bg-gradient-to-r from-yellow-50 to-orange-50 rounded-2xl p-6 border-l-4 border-yellow-300">
+                <p class="text-lg leading-relaxed">
+                    <span class="text-2xl">✨</span> Que eso sea lo importante: <strong class="text-orange-500">el proceso detrás de cada cosita</strong>, cada paso que diste con valentía y pasión.
+                </p>
+            </div>
+            
+            <div class="message-section section-4 bg-gradient-to-r from-purple-50 to-pink-50 rounded-2xl p-6 border-l-4 border-purple-300">
+                <p class="text-lg leading-relaxed">
+                    <span class="text-2xl">📞</span> Aún estamos a tiempo de esperar esa llamada. Recuerda que <strong class="text-purple-500">tus momentos importantes y tus sueños, también son los míos</strong>.
+                </p>
+            </div>
+        </div>
+        
+        <!-- Footer interactivo -->
+        <div class="mt-10 text-center">
+            <button onclick="mostrarMensaje()" class="btn-interactive bg-gradient-to-r from-pink-400 to-purple-400 text-white px-8 py-3 rounded-full font-semibold text-lg shadow-lg">
+                💝 Toca aquí
+            </button>
+            <div id="mensajeExtra" class="mt-6 hidden">
+                <div class="bg-gradient-to-r from-rose-100 to-pink-100 rounded-2xl p-6 animate-pulse">
+                    <p class="handwriting text-3xl text-pink-600">
+                        Estoy orgulloso de ti y siempre estaré a tu lado ❤️
+                    </p>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+    
+    <script>
+        function mostrarMensaje() {
+            const mensaje = document.getElementById('mensajeExtra');
+            mensaje.classList.remove('hidden');
+            
+            // Crear corazones flotantes
+            for (let i = 0; i < 15; i++) {
+                crearCorazon();
+            }
+        }
+        
+        function crearCorazon() {
+            const corazon = document.createElement('div');
+            corazon.textContent = ['💕', '💖', '💗', '💝', '✨'][Math.floor(Math.random() * 5)];
+            corazon.style.position = 'fixed';
+            corazon.style.left = Math.random() * 100 + 'vw';
+            corazon.style.top = '100vh';
+            corazon.style.fontSize = Math.random() * 20 + 20 + 'px';
+            corazon.style.opacity = '1';
+            corazon.style.transition = 'all 3s ease-out';
+            corazon.style.pointerEvents = 'none';
+            corazon.style.zIndex = '1000';
+            
+            document.body.appendChild(corazon);
+            
+            setTimeout(() => {
+                corazon.style.top = '-100px';
+                corazon.style.opacity = '0';
+                corazon.style.transform = `translateX(${(Math.random() - 0.5) * 200}px) rotate(${Math.random() * 360}deg)`;
+            }, 50);
+            
+            setTimeout(() => {
+                corazon.remove();
+            }, 3100);
+        }
+        
+        // Agregar interacción al pasar el mouse sobre las secciones
+        document.querySelectorAll('.message-section').forEach(section => {
+            section.addEventListener('mouseenter', function() {
+                this.style.transform = 'scale(1.02)';
+                this.style.transition = 'transform 0.3s ease';
+            });
+            
+            section.addEventListener('mouseleave', function() {
+                this.style.transform = 'scale(1)';
+            });
+        });
+    </script>
+</body>
+</html>
